@@ -1,0 +1,14 @@
+{"timestamp": "2025-10-18T15:34:02.480424", "level": "info", "message": "Загрузка конфигурации мониторинга из config/monitoring_config.yaml"}
+{"timestamp": "2025-10-18T15:34:02.480850", "level": "info", "message": "URL: http://localhost:8000"}
+{"timestamp": "2025-10-18T15:34:02.481249", "level": "info", "message": "Интервал проверки: 30 секунд"}
+{"timestamp": "2025-10-18T15:34:02.481855", "level": "info", "message": "Проверка состояния сервиса..."}
+{"timestamp": "2025-10-18T15:34:08.064368", "level": "info", "message": "Предсказание: demo.jpg | Статус: 200 | Время: 5471.10 мс | Предсказание: a woman sitting on the beach with her dog"}
+{"timestamp": "2025-10-18T15:34:38.066817", "level": "info", "message": "Проверка состояния сервиса..."}
+{"timestamp": "2025-10-18T15:34:42.997759", "level": "info", "message": "Предсказание: demo.jpg | Статус: 200 | Время: 4907.78 мс | Предсказание: a woman sitting on the beach with her dog"}
+{"timestamp": "2025-10-18T15:44:49.295379", "level": "info", "message": "Загрузка конфигурации мониторинга из config/monitoring_config.yaml"}
+{"timestamp": "2025-10-18T15:44:49.296955", "level": "info", "message": "URL: http://localhost:8000"}
+{"timestamp": "2025-10-18T15:44:49.297167", "level": "info", "message": "Интервал проверки: 30 секунд"}
+{"timestamp": "2025-10-18T15:44:49.297818", "level": "info", "message": "Проверка состояния сервиса..."}
+{"timestamp": "2025-10-18T15:44:56.846043", "level": "info", "message": "Предсказание: demo.jpg | Статус: 200 | Время: 5340.06 мс | Предсказание: a woman sitting on the beach with her dog"}
+{"timestamp": "2025-10-18T15:45:26.849919", "level": "info", "message": "Проверка состояния сервиса..."}
+{"timestamp": "2025-10-18T15:45:31.486242", "level": "info", "message": "Предсказание: demo.jpg | Статус: 200 | Время: 4613.97 мс | Предсказание: a woman sitting on the beach with her dog"}

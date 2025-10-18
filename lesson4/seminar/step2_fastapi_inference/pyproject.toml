@@ -13,9 +13,10 @@ python-multipart = "^0.0.6"
 pillow = "^10.0.0"
 onnxruntime = "^1.16.0"
 transformers = "^4.35.0"
-torch = "^2.1.0"
+torch = { path = "/Users/alexanderkostromin/Downloads/torch-2.8.0a0+gitba56102-cp312-cp312-macosx_12_0_x86_64.whl" }
 numpy = "^1.24.0"
 pydantic = "^2.5.0"
+python-dotenv = "^1.0.1"
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "^3.5.0"
